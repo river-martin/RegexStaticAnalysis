@@ -19,3 +19,5 @@ test_framework/stored_test_results/*
 hs_err_pid*
 
 *.swp
+polyglot-analysis.txt
+snort3-analysis.txt
